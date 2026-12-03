@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Vista previa de CarteraPro - Cartera de Clientes">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#111c33"/>
+      <stop offset="100%" stop-color="#0c2a3a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(148,163,184,0.08)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <rect width="800" height="450" fill="url(#grid)"/>
+
+  <!-- Top bar -->
+  <rect x="28" y="24" width="744" height="48" rx="12" fill="rgba(15,23,42,0.85)" stroke="rgba(148,163,184,0.2)"/>
+  <circle cx="52" cy="48" r="7" fill="#38bdf8"/>
+  <text x="70" y="53" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="16" font-weight="700">CarteraPro</text>
+  <text x="168" y="52" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="12">Prospección &amp; Auditoría Digital por Rubro</text>
+  <rect x="572" y="36" width="84" height="24" rx="12" fill="rgba(56,189,248,0.16)" stroke="rgba(56,189,248,0.4)"/>
+  <text x="614" y="52" text-anchor="middle" fill="#7dd3fc" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">Next.js 16</text>
+  <rect x="666" y="36" width="90" height="24" rx="12" fill="rgba(45,212,191,0.16)" stroke="rgba(45,212,191,0.4)"/>
+  <text x="711" y="52" text-anchor="middle" fill="#5eead4" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">Leaflet Map</text>
+
+  <!-- Left panel: filters & leads -->
+  <rect x="28" y="88" width="286" height="334" rx="14" fill="rgba(15,23,42,0.78)" stroke="rgba(148,163,184,0.18)"/>
+  <text x="48" y="116" fill="#e2e8f0" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="700">Filtros Geográficos</text>
+
+  <rect x="48" y="128" width="246" height="32" rx="8" fill="#1e293b" stroke="rgba(148,163,184,0.22)"/>
+  <text x="60" y="148" fill="#cbd5e1" font-family="Inter, Segoe UI, sans-serif" font-size="11">Argentina › Buenos Aires › Moreno</text>
+
+  <rect x="48" y="168" width="118" height="28" rx="8" fill="rgba(56,189,248,0.14)" stroke="rgba(56,189,248,0.35)"/>
+  <text x="107" y="186" text-anchor="middle" fill="#7dd3fc" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">Sin sitio web</text>
+  <rect x="174" y="168" width="120" height="28" rx="8" fill="rgba(45,212,191,0.14)" stroke="rgba(45,212,191,0.35)"/>
+  <text x="234" y="186" text-anchor="middle" fill="#5eead4" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">Con contacto</text>
+
+  <text x="48" y="224" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600">PIPELINE DE LEADS</text>
+
+  <!-- Lead cards -->
+  <rect x="48" y="236" width="246" height="52" rx="10" fill="#1e293b" stroke="rgba(56,189,248,0.3)"/>
+  <text x="62" y="257" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="600">Gastronomía &amp; Locales</text>
+  <text x="62" y="275" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="10.5">Auditoría digital · Alta oportunidad</text>
+  <rect x="218" y="248" width="64" height="20" rx="10" fill="rgba(251,191,36,0.18)"/>
+  <text x="250" y="261" text-anchor="middle" fill="#fcd34d" font-family="Inter, Segoe UI, sans-serif" font-size="9.5" font-weight="600">Interesado</text>
+
+  <rect x="48" y="296" width="246" height="52" rx="10" fill="#1e293b" stroke="rgba(148,163,184,0.18)"/>
+  <text x="62" y="317" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="600">Clínicas &amp; Consultorios</text>
+  <text x="62" y="335" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="10.5">Sin sistema de turnos · Pitch listo</text>
+  <rect x="218" y="308" width="64" height="20" rx="10" fill="rgba(56,189,248,0.18)"/>
+  <text x="250" y="321" text-anchor="middle" fill="#7dd3fc" font-family="Inter, Segoe UI, sans-serif" font-size="9.5" font-weight="600">Contactado</text>
+
+  <rect x="48" y="356" width="246" height="52" rx="10" fill="#1e293b" stroke="rgba(16,185,129,0.35)"/>
+  <text x="62" y="377" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="600">Comercios &amp; Servicios</text>
+  <text x="62" y="395" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="10.5">Diagnóstico web completado</text>
+  <rect x="218" y="368" width="64" height="20" rx="10" fill="rgba(16,185,129,0.22)"/>
+  <text x="250" y="381" text-anchor="middle" fill="#6ee7b7" font-family="Inter, Segoe UI, sans-serif" font-size="9.5" font-weight="600">Ganado</text>
+
+  <!-- Right panel: Interactive Map -->
+  <rect x="330" y="88" width="442" height="334" rx="14" fill="#0b1526" stroke="rgba(148,163,184,0.2)"/>
+  <!-- Map roads -->
+  <path d="M 330 170 Q 460 150 560 220 T 772 260" fill="none" stroke="rgba(56,189,248,0.22)" stroke-width="3"/>
+  <path d="M 390 88 Q 430 220 490 310 T 620 422" fill="none" stroke="rgba(45,212,191,0.18)" stroke-width="2.5"/>
+  <path d="M 330 320 Q 500 280 650 310 T 772 190" fill="none" stroke="rgba(148,163,184,0.14)" stroke-width="2"/>
+  <path d="M 550 88 L 510 422" fill="none" stroke="rgba(148,163,184,0.12)" stroke-width="1.5"/>
+
+  <!-- Radar pulse -->
+  <circle cx="545" cy="235" r="78" fill="rgba(56,189,248,0.06)" stroke="rgba(56,189,248,0.2)" stroke-dasharray="4 4"/>
+  <circle cx="545" cy="235" r="42" fill="rgba(45,212,191,0.08)" stroke="rgba(45,212,191,0.28)"/>
+
+  <!-- Map pins -->
+  <g transform="translate(545,235)">
+    <circle r="10" fill="#38bdf8"/>
+    <circle r="4" fill="#0f172a"/>
+  </g>
+  <g transform="translate(455,180)">
+    <circle r="8" fill="#2dd4bf"/>
+    <circle r="3" fill="#0f172a"/>
+  </g>
+  <g transform="translate(635,205)">
+    <circle r="8" fill="#fbbf24"/>
+    <circle r="3" fill="#0f172a"/>
+  </g>
+  <g transform="translate(490,310)">
+    <circle r="8" fill="#38bdf8"/>
+    <circle r="3" fill="#0f172a"/>
+  </g>
+  <g transform="translate(650,315)">
+    <circle r="8" fill="#10b981"/>
+    <circle r="3" fill="#0f172a"/>
+  </g>
+
+  <!-- Floating map KPI card -->
+  <rect x="352" y="344" width="398" height="58" rx="12" fill="rgba(15,23,42,0.9)" stroke="rgba(56,189,248,0.3)"/>
+  <text x="372" y="368" fill="#f8fafc" font-family="Inter, Segoe UI, sans-serif" font-size="12.5" font-weight="700">Mapa Interactivo de Comercios &amp; Oportunidades</text>
+  <text x="372" y="388" fill="#94a3b8" font-family="Inter, Segoe UI, sans-serif" font-size="11">País · Provincia · Localidad · Distrito · Generador de Pitch</text>
+</svg>
