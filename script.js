@@ -461,5 +461,65 @@ function initProjectsCarousel() {
   updateIndicators(0);
 }
 
+// Lightbox para ampliar capturas de proyectos al hacer clic
+function initProjectLightbox() {
+  const lightbox = document.querySelector("#projectLightbox");
+  const lightboxImg = document.querySelector("#lightboxImg");
+  const lightboxCaption = document.querySelector("#lightboxCaption");
+  const closeBtn = document.querySelector("#lightboxClose");
+  const visuals = document.querySelectorAll(".project-visual");
+
+  if (!lightbox || !lightboxImg || visuals.length === 0) return;
+
+  function openLightbox(src, title) {
+    lightboxImg.src = src;
+    lightboxImg.alt = title;
+    if (lightboxCaption) lightboxCaption.textContent = title;
+    lightbox.classList.add("open");
+    lightbox.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLightbox() {
+    lightbox.classList.remove("open");
+    lightbox.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+  }
+
+  visuals.forEach((visual) => {
+    visual.setAttribute("role", "button");
+    visual.setAttribute("tabindex", "0");
+    visual.setAttribute("title", "Clic para ampliar imagen");
+
+    const triggerOpen = () => {
+      const bg = visual.style.backgroundImage || "";
+      const match = bg.match(/url\(["']?([^"')]+)["']?\)/);
+      if (!match) return;
+      const card = visual.closest(".project-card");
+      const title = card?.querySelector("h3")?.textContent?.trim() || "Vista del proyecto";
+      openLightbox(match[1], title);
+    };
+
+    visual.addEventListener("click", triggerOpen);
+    visual.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        triggerOpen();
+      }
+    });
+  });
+
+  if (closeBtn) closeBtn.addEventListener("click", closeLightbox);
+  lightbox.addEventListener("click", (event) => {
+    if (event.target === lightbox) closeLightbox();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && lightbox.classList.contains("open")) {
+      closeLightbox();
+    }
+  });
+}
+
 initProjectsCarousel();
+initProjectLightbox();
 initCertsCarousel();
