@@ -174,178 +174,209 @@
       </section>
 
       <section class="content-wrap section" id="proyectos">
-        <div class="section-heading reveal">
-          <h2>Proyectos</h2>
+        <div class="projects-header reveal">
+          <div class="section-heading">
+            <p class="eyebrow">Trabajo y desarrollo</p>
+            <h2>Proyectos</h2>
+          </div>
+          <div class="projects-nav" aria-label="Controles del carrusel de proyectos">
+            <span class="projects-counter" id="projectsCounter" aria-live="polite">01 / 09</span>
+            <button type="button" class="carousel-arrow" id="projectsPrev" aria-label="Proyecto anterior" aria-controls="projectsTrack">&#10094;</button>
+            <button type="button" class="carousel-arrow" id="projectsNext" aria-label="Siguiente proyecto" aria-controls="projectsTrack">&#10095;</button>
+          </div>
         </div>
-        <div class="project-grid">
-          <article class="project-card reveal">
-            <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/hospital_san_lucas.png'); background-size: cover; background-position: center;"></div>
-            <div class="project-content">
-              <p class="project-type">Aplicación Web Full-Stack</p>
-              <h3>Web para Administración Hospitalaria</h3>
-              <p>Portal institucional y sistema de gestión hospitalaria con 3 roles (Administrativo, Doctor y Paciente), calendario mensual interactivo de turnos, historias clínicas cifradas con AES-256-GCM y auditoría de accesos.</p>
-              <div class="project-tags">
-                <span>Next.js</span>
-                <span>TypeScript</span>
-                <span>Prisma</span>
-                <span>PostgreSQL</span>
-                <span>Tailwind CSS</span>
-                <span>AES-256</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/urhiel-tao/web-de-hospital" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Ver en GitHub</a>
-              </div>
-            </div>
-          </article>
 
-          <article class="project-card reveal">
-            <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/automatrix.png'); background-size: cover; background-position: center;"></div>
-            <div class="project-content">
-              <p class="project-type">Sistema Full-Stack &amp; TDAs</p>
-              <h3>AUTOMATRIX — Gestión Operativa y AVL</h3>
-              <p>Plataforma full-stack de gestión de tareas, Mesa de Ayuda (Cola FIFO y Pila LIFO), estadísticas SVG en tiempo real y visualización interactiva de Árbol AVL con búsqueda O(log n) en Python puro y SQLite sin dependencias externas.</p>
-              <div class="project-tags">
-                <span>Python</span>
-                <span>SQLite</span>
-                <span>TDAs / AVL</span>
-                <span>API REST</span>
-                <span>JavaScript</span>
-                <span>SVG</span>
+        <div class="projects-carousel-wrapper reveal" role="region" aria-label="Carrusel de proyectos">
+          <div class="project-grid" id="projectsTrack" tabindex="0" aria-label="Lista de proyectos">
+            <article class="project-card" data-project-index="0">
+              <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/hospital_san_lucas.png'); background-size: cover; background-position: center;">
+                <span class="project-index">01</span>
               </div>
-              <div class="project-links">
-                <a href="https://github.com/urhiel-tao/automatrix" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Ver en GitHub</a>
+              <div class="project-content">
+                <p class="project-type">Aplicación Web Full-Stack</p>
+                <h3>Web para Administración Hospitalaria</h3>
+                <p>Portal institucional y sistema de gestión hospitalaria con 3 roles (Administrativo, Doctor y Paciente), calendario mensual interactivo de turnos, historias clínicas cifradas con AES-256-GCM y auditoría de accesos.</p>
+                <div class="project-tags">
+                  <span>Next.js</span>
+                  <span>TypeScript</span>
+                  <span>Prisma</span>
+                  <span>PostgreSQL</span>
+                  <span>Tailwind CSS</span>
+                  <span>AES-256</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/urhiel-tao/web-de-hospital" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver en GitHub</a>
+                </div>
               </div>
-            </div>
-          </article>
+            </article>
 
-          <article class="project-card reveal">
-            <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/cartera_clientes.svg'); background-size: cover; background-position: center;"></div>
-            <div class="project-content">
-              <p class="project-type">Prospección &amp; Mapas Interactivos</p>
-              <h3>CarteraPro — Cartera de Clientes</h3>
-              <p>Plataforma de prospección comercial y auditoría digital de comercios por rubro, con mapa interactivo en Leaflet, filtros jerárquicos por país, provincia, localidad y distrito, seguimiento de leads y generador de pitch.</p>
-              <div class="project-tags">
-                <span>Next.js</span>
-                <span>TypeScript</span>
-                <span>React</span>
-                <span>Tailwind CSS</span>
-                <span>Leaflet</span>
+            <article class="project-card" data-project-index="1">
+              <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/automatrix.png'); background-size: cover; background-position: center;">
+                <span class="project-index">02</span>
               </div>
-              <div class="project-links">
-                <a href="https://github.com/urhiel-tao/Cartera-de-Clientes" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Ver en GitHub</a>
+              <div class="project-content">
+                <p class="project-type">Sistema Full-Stack &amp; TDAs</p>
+                <h3>AUTOMATRIX — Gestión Operativa y AVL</h3>
+                <p>Plataforma full-stack de gestión de tareas, Mesa de Ayuda (Cola FIFO y Pila LIFO), estadísticas SVG en tiempo real y visualización interactiva de Árbol AVL con búsqueda O(log n) en Python puro y SQLite sin dependencias externas.</p>
+                <div class="project-tags">
+                  <span>Python</span>
+                  <span>SQLite</span>
+                  <span>TDAs / AVL</span>
+                  <span>API REST</span>
+                  <span>JavaScript</span>
+                  <span>SVG</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/urhiel-tao/automatrix" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver en GitHub</a>
+                </div>
               </div>
-            </div>
-          </article>
+            </article>
 
-          <article class="project-card reveal">
-            <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/rag_doc_assistant.png'); background-size: cover; background-position: center;"></div>
-            <div class="project-content">
-              <p class="project-type">Inteligencia Artificial & RAG</p>
-              <h3>DocDesk - Asistente Documental RAG</h3>
-              <p>Sistema RAG para consulta y análisis semántico de PDFs con FastAPI, ChromaDB y Google Gemini. Segmentación de texto, búsqueda vectorial por similitud coseno y respuestas sin alucinaciones con citas de página.</p>
-              <div class="project-tags">
-                <span>Python</span>
-                <span>FastAPI</span>
-                <span>ChromaDB</span>
-                <span>RAG</span>
-                <span>PyPDF</span>
-                <span>Tests</span>
+            <article class="project-card" data-project-index="2">
+              <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/cartera_clientes.svg'); background-size: cover; background-position: center;">
+                <span class="project-index">03</span>
               </div>
-              <div class="project-links">
-                <a href="https://github.com/urhiel-tao/rag-doc-assistant" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Ver en GitHub</a>
+              <div class="project-content">
+                <p class="project-type">Prospección &amp; Mapas Interactivos</p>
+                <h3>CarteraPro — Cartera de Clientes</h3>
+                <p>Plataforma de prospección comercial y auditoría digital de comercios por rubro, con mapa interactivo en Leaflet, filtros jerárquicos por país, provincia, localidad y distrito, seguimiento de leads y generador de pitch.</p>
+                <div class="project-tags">
+                  <span>Next.js</span>
+                  <span>TypeScript</span>
+                  <span>React</span>
+                  <span>Tailwind CSS</span>
+                  <span>Leaflet</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/urhiel-tao/Cartera-de-Clientes" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver en GitHub</a>
+                </div>
               </div>
-            </div>
-          </article>
+            </article>
 
-          <article class="project-card reveal">
-            <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/sga_sistema.png'); background-size: cover; background-position: center;"></div>
-            <div class="project-content">
-              <p class="project-type">Sistema Web en Equipo</p>
-              <h3>Sistema de Gestión Académica (SGA)</h3>
-              <p>Sistema web institucional desarrollado en equipo de 7 personas para centralizar alumnos, docentes, carreras, planes de estudio, asistencia, actas y exportación automática del Libro Matriz en Excel.</p>
-              <div class="project-tags">
-                <span>Python</span>
-                <span>Django</span>
-                <span>PostgreSQL</span>
-                <span>Docker</span>
-                <span>openpyxl</span>
+            <article class="project-card" data-project-index="3">
+              <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/rag_doc_assistant.png'); background-size: cover; background-position: center;">
+                <span class="project-index">04</span>
               </div>
-              <div class="project-links">
-                <a href="https://github.com/urhiel-tao/web_institucional" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Ver en GitHub</a>
+              <div class="project-content">
+                <p class="project-type">Inteligencia Artificial &amp; RAG</p>
+                <h3>DocDesk - Asistente Documental RAG</h3>
+                <p>Sistema RAG para consulta y análisis semántico de PDFs con FastAPI, ChromaDB y Google Gemini. Segmentación de texto, búsqueda vectorial por similitud coseno y respuestas sin alucinaciones con citas de página.</p>
+                <div class="project-tags">
+                  <span>Python</span>
+                  <span>FastAPI</span>
+                  <span>ChromaDB</span>
+                  <span>RAG</span>
+                  <span>PyPDF</span>
+                  <span>API REST</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/urhiel-tao/rag-doc-assistant" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver en GitHub</a>
+                </div>
               </div>
-            </div>
-          </article>
+            </article>
 
-          <article class="project-card reveal">
-            <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/calculadora_cientifica.png'); background-size: cover; background-position: center;"></div>
-            <div class="project-content">
-              <p class="project-type">Aplicación de Escritorio</p>
-              <h3>Calculadora Científica</h3>
-              <p>Calculadora científica de escritorio desarrollada en Python con interfaz gráfica en Tkinter, soporte para funciones trigonométricas en grados/radianes, historial y validaciones matemáticas.</p>
-              <div class="project-tags">
-                <span>Python</span>
-                <span>Tkinter</span>
-                <span>Lógica matemática</span>
+            <article class="project-card" data-project-index="4">
+              <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/sga_sistema.png'); background-size: cover; background-position: center;">
+                <span class="project-index">05</span>
               </div>
-              <div class="project-links">
-                <a href="https://github.com/urhiel-tao/calculadora-cientifica" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Ver en GitHub</a>
+              <div class="project-content">
+                <p class="project-type">Sistema Web en Equipo</p>
+                <h3>Sistema de Gestión Académica (SGA)</h3>
+                <p>Sistema web institucional desarrollado en equipo de 7 personas para centralizar alumnos, docentes, carreras, planes de estudio, asistencia, actas y exportación automática del Libro Matriz en Excel.</p>
+                <div class="project-tags">
+                  <span>Python</span>
+                  <span>Django</span>
+                  <span>PostgreSQL</span>
+                  <span>Docker</span>
+                  <span>openpyxl</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/urhiel-tao/web_institucional" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver en GitHub</a>
+                </div>
               </div>
-            </div>
-          </article>
+            </article>
 
-          <article class="project-card reveal">
-            <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/laberinto_proceso.png'); background-size: cover; background-position: center;"></div>
-            <div class="project-content">
-              <p class="project-type">Algoritmos e Interfaz Gráfica</p>
-              <h3>Laberinto Python</h3>
-              <p>Generador procedural de laberintos mediante búsqueda en profundidad (DFS iterativo con backtracking) y resolutor automático con prioridad direccional e interfaz gráfica animada en Tkinter.</p>
-              <div class="project-tags">
-                <span>Python</span>
-                <span>Tkinter</span>
-                <span>DFS / Backtracking</span>
-                <span>Algoritmos</span>
+            <article class="project-card" data-project-index="5">
+              <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/calculadora_cientifica.png'); background-size: cover; background-position: center;">
+                <span class="project-index">06</span>
               </div>
-              <div class="project-links">
-                <a href="https://github.com/urhiel-tao/Laberinto_Python" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Ver en GitHub</a>
+              <div class="project-content">
+                <p class="project-type">Aplicación de Escritorio</p>
+                <h3>Calculadora Científica</h3>
+                <p>Calculadora científica de escritorio desarrollada en Python con interfaz gráfica en Tkinter, soporte para funciones trigonométricas en grados/radianes, historial y validaciones matemáticas.</p>
+                <div class="project-tags">
+                  <span>Python</span>
+                  <span>Tkinter</span>
+                  <span>Lógica matemática</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/urhiel-tao/calculadora-cientifica" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver en GitHub</a>
+                </div>
               </div>
-            </div>
-          </article>
+            </article>
 
-          <article class="project-card reveal">
-            <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/juego_tetris.png'); background-size: cover; background-position: center;"></div>
-            <div class="project-content">
-              <p class="project-type">Juego Clásico</p>
-              <h3>Tetris</h3>
-              <p>Recreación del clásico Tetris en Python con Pygame, estructurada con programación orientada a objetos (POO), rotación estilo SRS con wall kicks, sonidos sintetizados y récord persistente en JSON.</p>
-              <div class="project-tags">
-                <span>Python</span>
-                <span>Pygame</span>
-                <span>POO</span>
-                <span>JSON</span>
+            <article class="project-card" data-project-index="6">
+              <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/laberinto_proceso.png'); background-size: cover; background-position: center;">
+                <span class="project-index">07</span>
               </div>
-              <div class="project-links">
-                <a href="https://github.com/urhiel-tao/Tetris" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Ver en GitHub</a>
+              <div class="project-content">
+                <p class="project-type">Algoritmos e Interfaz Gráfica</p>
+                <h3>Laberinto Python</h3>
+                <p>Generador procedural de laberintos mediante búsqueda en profundidad (DFS iterativo con backtracking) y resolutor automático con prioridad direccional e interfaz gráfica animada en Tkinter.</p>
+                <div class="project-tags">
+                  <span>Python</span>
+                  <span>Tkinter</span>
+                  <span>DFS / Backtracking</span>
+                  <span>Algoritmos</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/urhiel-tao/Laberinto_Python" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver en GitHub</a>
+                </div>
               </div>
-            </div>
-          </article>
+            </article>
 
-          <article class="project-card reveal">
-            <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/dataskin.png'); background-size: cover; background-position: center;"></div>
-            <div class="project-content">
-              <p class="project-type">Aplicación CLI</p>
-              <h3>DataSkins</h3>
-              <p>Aplicación interactiva por consola (CLI) en Python para gestión de usuarios, inventario con filtros, apertura de cajas por probabilidad y mercado de ítems. Proyecto grupal (fork de ReFraX32/DataSkins).</p>
-              <div class="project-tags">
-                <span>Python</span>
-                <span>CLI</span>
-                <span>Archivos .dat</span>
-                <span>Proyecto grupal</span>
+            <article class="project-card" data-project-index="7">
+              <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/juego_tetris.png'); background-size: cover; background-position: center;">
+                <span class="project-index">08</span>
               </div>
-              <div class="project-links">
-                <a href="https://github.com/urhiel-tao/DataSkins" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Ver en GitHub</a>
+              <div class="project-content">
+                <p class="project-type">Juego Clásico</p>
+                <h3>Tetris</h3>
+                <p>Recreación del clásico Tetris en Python con Pygame, estructurada con programación orientada a objetos (POO), rotación estilo SRS con wall kicks, sonidos sintetizados y récord persistente en JSON.</p>
+                <div class="project-tags">
+                  <span>Python</span>
+                  <span>Pygame</span>
+                  <span>POO</span>
+                  <span>JSON</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/urhiel-tao/Tetris" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver en GitHub</a>
+                </div>
               </div>
-            </div>
-          </article>
+            </article>
+
+            <article class="project-card" data-project-index="8">
+              <div class="project-visual" aria-hidden="true" style="background-image: url('img/proyectos/dataskin.png'); background-size: cover; background-position: center;">
+                <span class="project-index">09</span>
+              </div>
+              <div class="project-content">
+                <p class="project-type">Aplicación CLI</p>
+                <h3>DataSkins</h3>
+                <p>Aplicación interactiva por consola (CLI) en Python para gestión de usuarios, inventario con filtros, apertura de cajas por probabilidad y mercado de ítems. Proyecto grupal (fork de ReFraX32/DataSkins).</p>
+                <div class="project-tags">
+                  <span>Python</span>
+                  <span>CLI</span>
+                  <span>Archivos .dat</span>
+                  <span>Proyecto grupal</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/urhiel-tao/DataSkins" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Ver en GitHub</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="projects-dots" id="projectsDots" role="tablist" aria-label="Indicadores de proyectos"></div>
         </div>
       </section>
 

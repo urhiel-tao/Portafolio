@@ -318,4 +318,148 @@ function initCertsCarousel() {
   });
 }
 
+// Proyectos Carousel (Desktop + Mobile scroll-snap + Dots + Counter + Arrows + Keyboard)
+function initProjectsCarousel() {
+  const track = document.querySelector("#projectsTrack");
+  if (!track) return;
+
+  const cards = Array.from(track.querySelectorAll(".project-card"));
+  const dotsContainer = document.querySelector("#projectsDots");
+  const prevBtn = document.querySelector("#projectsPrev");
+  const nextBtn = document.querySelector("#projectsNext");
+  const counterEl = document.querySelector("#projectsCounter");
+
+  if (cards.length === 0) return;
+
+  let currentIndex = 0;
+  let scrollTicking = false;
+
+  const formatNum = (n) => String(n).padStart(2, "0");
+
+  const dots = [];
+  if (dotsContainer) {
+    dotsContainer.innerHTML = "";
+    cards.forEach((card, idx) => {
+      const title = card.querySelector("h3")?.textContent?.trim() || `Proyecto ${idx + 1}`;
+      const dot = document.createElement("button");
+      dot.type = "button";
+      dot.className = idx === 0 ? "projects-dot active" : "projects-dot";
+      dot.setAttribute("role", "tab");
+      dot.setAttribute("aria-selected", String(idx === 0));
+      dot.setAttribute("aria-label", `Ir al proyecto ${idx + 1}: ${title}`);
+      dot.addEventListener("click", () => scrollToCard(idx));
+      dot.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowRight") {
+          event.preventDefault();
+          const nextIdx = (idx + 1) % cards.length;
+          dots[nextIdx].focus();
+          scrollToCard(nextIdx);
+        } else if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          const prevIdx = (idx - 1 + cards.length) % cards.length;
+          dots[prevIdx].focus();
+          scrollToCard(prevIdx);
+        }
+      });
+      dotsContainer.appendChild(dot);
+      dots.push(dot);
+    });
+  }
+
+  function updateIndicators(index) {
+    currentIndex = Math.max(0, Math.min(index, cards.length - 1));
+    if (counterEl) {
+      counterEl.textContent = `${formatNum(currentIndex + 1)} / ${formatNum(cards.length)}`;
+    }
+    dots.forEach((dot, idx) => {
+      const isActive = idx === currentIndex;
+      dot.classList.toggle("active", isActive);
+      dot.setAttribute("aria-selected", String(isActive));
+    });
+  }
+
+  function scrollToCard(index) {
+    const targetIndex = (index + cards.length) % cards.length;
+    const targetCard = cards[targetIndex];
+    if (!targetCard) return;
+
+    const targetLeft = targetCard.offsetLeft - track.offsetLeft;
+    track.scrollTo({
+      left: targetLeft,
+      behavior: prefersReducedMotion.matches ? "auto" : "smooth",
+    });
+    updateIndicators(targetIndex);
+  }
+
+  if (prevBtn) {
+    prevBtn.addEventListener("click", () => {
+      const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+      if (track.scrollLeft <= 8) {
+        track.scrollTo({
+          left: maxScroll,
+          behavior: prefersReducedMotion.matches ? "auto" : "smooth",
+        });
+      } else {
+        scrollToCard(currentIndex - 1);
+      }
+    });
+  }
+
+  if (nextBtn) {
+    nextBtn.addEventListener("click", () => {
+      const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+      if (track.scrollLeft >= maxScroll - 8) {
+        scrollToCard(0);
+      } else {
+        scrollToCard(currentIndex + 1);
+      }
+    });
+  }
+
+  track.addEventListener(
+    "scroll",
+    () => {
+      if (scrollTicking) return;
+      scrollTicking = true;
+      requestAnimationFrame(() => {
+        const scrollLeft = track.scrollLeft;
+        let closestIndex = 0;
+        let minDistance = Infinity;
+
+        cards.forEach((card, idx) => {
+          const cardStart = card.offsetLeft - track.offsetLeft;
+          const dist = Math.abs(scrollLeft - cardStart);
+          if (dist < minDistance) {
+            minDistance = dist;
+            closestIndex = idx;
+          }
+        });
+
+        updateIndicators(closestIndex);
+        scrollTicking = false;
+      });
+    },
+    { passive: true }
+  );
+
+  track.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowRight") {
+      event.preventDefault();
+      scrollToCard(currentIndex + 1);
+    } else if (event.key === "ArrowLeft") {
+      event.preventDefault();
+      scrollToCard(currentIndex - 1);
+    } else if (event.key === "Home") {
+      event.preventDefault();
+      scrollToCard(0);
+    } else if (event.key === "End") {
+      event.preventDefault();
+      scrollToCard(cards.length - 1);
+    }
+  });
+
+  updateIndicators(0);
+}
+
+initProjectsCarousel();
 initCertsCarousel();
